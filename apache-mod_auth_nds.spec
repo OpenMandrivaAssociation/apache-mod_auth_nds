@@ -6,10 +6,10 @@
 Summary:	DSO module for the apache Web server
 Name:		apache-%{mod_name}
 Version:	2.0
-Release:	17
+Release:	18
 Group:		System/Servers
 License:	GPL
-URL:		https://www.gknw.com/development/apache/
+URL:		https://snomasterusa.com/development/apache/
 Source0: 	http://www.gknw.com/development/apache/httpd-2.0/unix/modules/%{mod_name}-%{version}beta.tar.bz2
 Source1:	%{mod_conf}.bz2
 Patch0:		mod_auth_nds-2.0-register.patch
